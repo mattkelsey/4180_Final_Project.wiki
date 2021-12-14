@@ -122,8 +122,8 @@ int  count,ended,timeout;
 char buf[2024];
 char snd[1024];
  
-char ssid[32] = "Theory West - Resident";     // enter WiFi router ssid inside the quotes
-char pwd [32] = ""; // enter WiFi router password inside the quotes
+char ssid[32] = "GTother";     // enter WiFi router ssid inside the quotes
+char pwd [32] = "GeorgeP@1927"; // enter WiFi router password inside the quotes
  
 int should_stop = 1;
 
@@ -228,11 +228,11 @@ int main()
         pc.printf("---------- Turning Servo to Start Position ----------\r\n");
         // Turn indexer to initial state
         index_servo = 1.0;
-        wait(0.5);
+        wait(2);
         agitator.speed(0.6);
-        wait(1.5);
+        wait(1);
         agitator.speed(0.0);
-        wait(0.5);
+        wait(1);
         pc.printf("---------- Moving Skittle to Color Sensor Position ----------\r\n");
         // Turn skittle to color sensor
         index_servo = 0.5;
@@ -311,6 +311,9 @@ int main()
             slide_servo = 0.1;
             skittle_count++;
             purple_count++;
+            sprintf(snd, "p=%d\r\n", purple_count);
+            SendCMD();
+            wait(0.5);
         } else if (h <= 13.0) {
             pc.printf("Skittle is: Red\n");
             uLCD.filled_circle(63, 65, 40, 0xFF1500);
@@ -318,6 +321,9 @@ int main()
             slide_servo = 0.3;
             skittle_count++;
             red_count++;
+            sprintf(snd, "r=%d\r\n", red_count);
+            SendCMD();
+            wait(0.5);
         } else if (h <= 25.0 && h > 13.0) {
             pc.printf("Skittle is: Orange\n");
             uLCD.filled_circle(63, 65, 40, 0xFF9900);
@@ -325,6 +331,9 @@ int main()
             slide_servo = 0.5;
             skittle_count++;
             orange_count++;
+            sprintf(snd, "o=%d\r\n", orange_count);
+            SendCMD();
+            wait(0.5);
         } else if (h <= 75.0 && h >= 50.0) {
             pc.printf("Skittle is: Yellow\n");
             uLCD.filled_circle(63, 65, 40, 0xFFF700);
@@ -332,6 +341,9 @@ int main()
             slide_servo = 0.7;
             skittle_count++;
             yellow_count++;
+            sprintf(snd, "y=%d\r\n", yellow_count);
+            SendCMD();
+            wait(0.5);
         } else if (h <= 125.0 && h >= 105.0) {
             pc.printf("Skittle is: Green\n");
             uLCD.filled_circle(63, 65, 40, 0x00ED20);
@@ -339,6 +351,9 @@ int main()
             slide_servo = 0.9;
             skittle_count++;
             green_count++;
+            sprintf(snd, "g=%d\r\n", green_count);
+            SendCMD();
+            wait(0.5);
         } else {
             pc.printf("Error Reading Skittle Color\n");
             //uLCD.filled_circle(63, 65, 40, 0xFF1500);
@@ -346,16 +361,20 @@ int main()
         }
         
       //  //Send the count # to the webpage
-        sprintf(snd, "tot,r,y,g,o,p=%d,%d,%d,%d,%d,%d\r\n", skittle_count, red_count, yellow_count, green_count, orange_count, purple_count);
+        //sprintf(snd, "print(\"hello\")\r\n");
+        //sprintf(snd, "tot,r,y,g,o,p=%d,%d,%d,%d,%d,%d\r\n", skittle_count, red_count, yellow_count, green_count, orange_count, purple_count);
+        sprintf(snd, "tot=%d\r\n", skittle_count);
+        //strcpy(snd, "tot,r,y,g,o,p=0,0,0,0,0,0\r\n");
+        //wait(0.2);
         SendCMD();
         getreply();
-        wait(0.5);
+        wait(2);
         
         // Move shoot to correct bin
         pc.printf("---------- Moving Skittle to Drop Position ----------\r\n");
         // Drop Skittle
         index_servo = 0.0;
-        wait(0.5);
+        wait(1);
         pc.printf("---------- Skittle Sorted ----------\r\n");
         pc.printf("\r\n");
     }
@@ -455,6 +474,7 @@ void getreply()
         }
     }
 }
+ 
 ```
 
 ## Going Forward
