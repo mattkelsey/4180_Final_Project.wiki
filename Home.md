@@ -54,17 +54,18 @@ All 3D printed parts can be found in [this OnShape assembly](https://cad.onshape
 ## Schematic and Assembly
 
 Schematic:
+
 ![schematic](https://scontent-iad3-1.xx.fbcdn.net/v/t1.15752-9/260765594_1066610977430118_4681348832438312455_n.png?_nc_cat=103&ccb=1-5&_nc_sid=ae9488&_nc_ohc=W-68NmsBJzgAX-Y1XBE&_nc_ht=scontent-iad3-1.xx&oh=03_AVLE0MqCqH9uhDrSiqTGCvQznZqmTlGxKPMehvCtR7v6mw&oe=61DE8D4E)
 
 
 Below you can see the assembly for the inside of the skittle sorter. Once all the pieces are in place, the box it is assembled inside can be folded into a cube. This makes maintenance easy because instead of digging inside the cube, you can simply unfold the device to access the components.
 
-![layed out](https://lh3.googleusercontent.com/B-yyio_qIG667n69EOjknoCv64arGyMy1z-bO-Isgi9NMupt0Z6TLrcSex_s7M3DZrnRfk_4IK6C-ttXdF_xEZBEnnyFYIEhZc9R_d2fLKEM2s1HxZCRjjL3D-UtJ6dlAyh0-MECBXvgEXAiUmECFtIRzbrVT9u9Ozpb2r5_fer5ZmLcb1loP7nbVc35ad6x9mHGbxo-wY59Wen80nHZZT1iKo0il1sLVMthjQnc4oVKWyVM3WJ_9_b1vqvmwAgwCnq0ovqEd5ZkBg2yOuCEx_QgnM8XzDvFRhkwlF1gLXvJYJS1IC08nadP_ibhl01YV8i917zsqZavvIQ0d0U6SSG1BPZNL1U1PJDV9bTjKf5RatoqunYiDn45AoOwRB3tIX5SebMHV6-9xX8BcxurFORrpDqi8UzI9-G4g5F3bxPnxEFLu_TBWgeLPaYN2V00eanJipJTQXfBksqVBrCAxAjeNAHlvaX5UTvmYFL0HBzFxs7jiVvjDzUdinOW3UCwpcHvxVQwMWdhJ_pmRnB_y0YSMlN_NVpX3Ua7fyRP5ctouSLYw__Ku8JK1Zed12iIvwsqXYBZNwOivdjOLWOq4tUMMI9G1_3o5m8kP7pAruz5JIhI7mUyi6MTSogX_8iKXZlJ2m8W2yrtRoTDoUuZtBfcIosZpzU1hATU3mg1WdteKqFkCbjJjt2yYGupqYROL2FKRJmtMStT0amXB0PATn7I=w770-h1026-no?authuser=0)
+![layed out](https://i.imgur.com/gnZyPmv.jpeg)
 
 Once the box is folded, the sorting mechanism and chute servo can be mounted as seen here:
-![assembled](https://lh3.googleusercontent.com/I-uLngkXrbj8bUwMxjZMmtZcb3-1Nw0MqKDSv8_kEeuXt0_uJYjyX7qd2cO4ig53HRrz_M5RVogErM-5JJko0QXx_uAYcjcT9phhUB9Rz9c_xsYqT_M4abcK4wBORjxEZBr2_sK2qu-G8_e5RoGRMy95vOG-p8gF7uGE4omQRzpAeC-9yPc8j5W-u2qarBiHnBgwlO6ll2XsiPqTZOaHIOgM_auvid0iWd3MMNX7sjfvE2UGJyVry01aTjODfNjbH0nQ1H-9DJ0kn0_mdGwVcAfFg1HO8oXAv2tIUIydQDlk1x2NQwYAK6LPkf5IErWNInDbNt4awO3faQGjdkqftPW9EjTs2lwhdBOdxtZDoQYgWGOhIUXqDgof8r0fyhGR1bjQULHamW6XuY7gXfjyOZZM2DedtyxbL_goj9ZAPySaxqshIqfn_Hx52NHnbNJbYDFVnnIiROZHMhWC7F4Qclm1O8f5zGQAtV0Rfa9ZRtR8xuEL4-Gc2B6yAaCeDzjnNvK9Vh7B-m7SwCFxBLFt3LkOLvKv6D1Bq6_Si9dprNPHtwLsmAZ9h-LT8-Gb1_zsAM9DhnDLP_3Uw8L94krXIYWXrZ-o-DOchQ2jc2umpf4n6Lz_EOHaqENaAVRv7UfG0eDhJRLrAt4xe7A6lcsnwM6Dbdt4RQ6b_Z8kFMghBsI6TL-Qke5WQvMdjHPH0C8iTVyOtS84v_jzhFtmH0hup1Fu=w722-h962-no?authuser=0)
+![assembled](https://i.imgur.com/Kj7gUCI.jpeg)
 
-![complete](https://lh3.googleusercontent.com/_qVZIuxOuzMrhxka_WknLIannqonpWhxGdv5vVZleafwxQ_kX3k-AdbSwPQCYmnMIg-6l0M88jVDgT5wyUhuz3YF4--SLgL87IyihERDfP3kQo7N9itg43nv7Pxb0WdpIJ1FcuXty9MitEt3hgN6J_o5DTZjb_QGHcbEthpXhLQmUPVVMGhHQATDcN946fruFWnbxVn0NZA9vh8qUirJLu3ZwS9NPAIF5ErTYAcPOdgxAl9gQ0QGFJfiQxg9adMCwUQKkAn1akhBfVB3BPTRioQPyoi1GnMEa_tqsygWoVG5tGdwSbrEAY403KxNI08PdjUztbiKsdvuwCrsNqjZ-HZl0h10Mqu9fnKVOKOxg9EGAwIx8Iqud8u7y8z9YnNNSCYHENrkK62IG6GCnxPMSiUE9ro2Og2SXAvK2q-s2fiNGtkKuDOpzg3wZxuRkN4mdNFnhkNL3V_a31tUOPMDvDX-1wWixqrDBXOXAeVjO22Tw3zsapJAD3sYiSFstabp2M_pOj3JBruRLiuuh3qxwyuTQBu7QeOg3_OqhD9I8uMwt9a4U14tJUI3nYtNOp9v4IFSyl7Y0SZfClwZZCEFNJ3aQUfv6i5t_2VnOIqHEx_3AoaNhS49n__oxFtRTORMKTPVGS0RuP6HQgyQh9KfbLUSv7L5rU7FHclHIjagObxdguPmxTx0cZqvM0r6JwMhGjIUe9ULPtscgkH9SdeHgfc6=w996-h747-no?authuser=0)
+![complete](https://i.imgur.com/Kpn5jhd.jpeg)
 
 ## Source Code
 Before running the main loop, the Huzzah needs to be setup using the [Huzzah_helloworld](https://os.mbed.com/teams/Ece-4180-team-who/code/huzzah_helloWorld/). Once it has been setup once, it will remember the SSID and password, so it does not need to be included in the main source code.
