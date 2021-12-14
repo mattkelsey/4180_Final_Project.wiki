@@ -361,9 +361,7 @@ int main()
         }
         
       //  //Send the count # to the webpage
-        //sprintf(snd, "print(\"hello\")\r\n");
-        //sprintf(snd, "tot,r,y,g,o,p=%d,%d,%d,%d,%d,%d\r\n", skittle_count, red_count, yellow_count, green_count, orange_count, purple_count);
-        sprintf(snd, "tot=%d\r\n", skittle_count);
+         sprintf(snd, "tot=%d\r\n", skittle_count);
         //strcpy(snd, "tot,r,y,g,o,p=0,0,0,0,0,0\r\n");
         //wait(0.2);
         SendCMD();
