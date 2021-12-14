@@ -2,7 +2,7 @@
 **Team Members: Kia Mauricio and Matthew Kelsey**
 **Georgia Institute of Technology**
 
-Demo:
+Demo: https://www.youtube.com/watch?v=0TPc_Z-rKR8
 
 ## Table of Contents
 
@@ -344,6 +344,12 @@ int main()
             uLCD.text_char('?', 1, 1, WHITE);
         }
         
+      //  //Send the count # to the webpage
+        sprintf(snd, "tot,r,y,g,o,p=%d,%d,%d,%d,%d,%d\r\n", skittle_count, red_count, yellow_count, green_count, orange_count, purple_count);
+        SendCMD();
+        getreply();
+        wait(0.5);
+        
         // Move shoot to correct bin
         pc.printf("---------- Moving Skittle to Drop Position ----------\r\n");
         // Drop Skittle
@@ -357,7 +363,7 @@ int main()
 // Sets new ESP8266 baurate, change the esp.baud(xxxxx) to match your new setting once this has been executed
 void ESPsetbaudrate()
 {
-    strcpy(snd, "AT+CIOBAUD=115200\r\n");   // change the numeric value to the required baudrate
+    strcpy(snd, "AT+CIOBAUD=74880\r\n");   // change the numeric value to the required baudrate
     SendCMD();
 }
  
@@ -377,9 +383,12 @@ void ESPconfig()
         getreply();
         pc.printf(buf);
 
+    pc.printf("\n\n\n  If you get a valid (non zero) IP, ESP8266 has been set up.\r\n");
+    pc.printf("  Run this if you want to reconfig the ESP8266 at any time.\r\n");
+    pc.printf("  It saves the SSID and password settings internally\r\n");
     wait(10);
- 
     
+    //Send the initial count # to the webpage
     strcpy(snd, "tot,r,y,g,o,p=0,0,0,0,0,0\r\n");
     SendCMD();
     getreply();
@@ -388,35 +397,35 @@ void ESPconfig()
     pc.printf("\n---------- Setting up http server 1 ----------\r\n");
                   
     strcpy(snd, "srv=net.createServer(net.TCP)\r\n");
-        SendCMD();
-        wait(1);
-        strcpy(snd, "srv:listen(80,function(conn)\r\n");
-        SendCMD();
-        wait(1);
-        strcpy(snd, "conn:on(\"receive\",function(conn,payload)\r\n");
-        SendCMD();
-        wait(1);
-        
-        // tilda character used to stop program carrot to start
-        strcpy(snd, "if string.find(payload, \"GET /stop\") then print (\"~\"); conn:send(\"OK\")  elseif string.find(payload, \"GET /start\") then print(\"^\"); conn:send(\"OK\") else ");
-        SendCMD();
-        wait(1);
-        strcpy(snd, "conn:send('total-'..tot..' r-'..r..' g-'..g..' y-'..y..' o-'..o..' p-'..p..'') end\r\n");
-        SendCMD();
-        wait(.4);
+    SendCMD();
+    wait(.4);
+    strcpy(snd, "srv:listen(80,function(conn)\r\n");
+    SendCMD();
+    wait(.4);
+    strcpy(snd, "conn:on(\"receive\",function(conn,payload)\r\n");
+    SendCMD();
+    wait(.4);
+    
+    // tilda character used to stop program
+    strcpy(snd, "if string.find(payload, \"GET /stop\") then print (\"~\"); conn:send(\"OK\")  elseif string.find(payload, \"GET /start\") then print(\"^\"); conn:send(\"OK\") else ");
+    SendCMD();
+    wait(.4);
+    strcpy(snd, "conn:send('total-'..tot..' r-'..r..' g-'..g..' y-'..y..' o-'..o..' p-'..p..'') end\r\n");
+    SendCMD();
+    wait(.4);
 
-        strcpy(snd, "end)\r\n");
+    strcpy(snd, "end)\r\n");
     SendCMD();
-    wait(1);
+    wait(.4);
         
-        strcpy(snd, "conn:on(\"sent\",function(conn) conn:close() end)\r\n");
+    strcpy(snd, "conn:on(\"sent\",function(conn) conn:close() end)\r\n");
     SendCMD();
-    wait(1);
-        strcpy(snd, "end)\r\n");
+    wait(.4);
+    strcpy(snd, "end)\r\n");
     SendCMD();
     
-    wait(1);
-        timeout=17;
+    wait(0.3);
+    timeout=0;
     getreply();
     pc.printf(buf);
     pc.printf("\n---------- DONE ----------\r\n");
