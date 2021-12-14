@@ -448,5 +448,7 @@ void getreply()
 ```
 
 ## Going Forward
-
+* The hopper sometimes jams when a large quantity of Skittles is added. This is because the agitator that helps the Skittles feed into the indexer is not very powerful. A slightly modified agitator assembly coupled with a larger motor could handle larger volumes of Skittles.
+* Instead of serving it's own web-page, the Huzzah could instead make POST requests to a publicly hosted server. This server could be coded to handle POST requests from the Huzzah and keep track of the counts. This way, the counts could be accessed from anywhere, not just within the local network of the Huzzah.
+* The sorting cups have to fit within the radius of the distribution chute. Because of this, they have to be fairly small. If the chute was lengthened, the cups could increase in diameter and handle more Skittles.
 
